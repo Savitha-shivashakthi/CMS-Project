@@ -16,7 +16,7 @@ import objectRepositoryPOM.HomePage;
 import objectRepositoryPOM.OrganizationPage;
 
 @Listeners(ListenerImplementation1.class)
-public class CreateOrganization extends BaseClass1{
+public class CreateOrganizationTest extends BaseClass1{
 
 	@Test
 	public void create() throws IOException {
